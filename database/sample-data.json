@@ -1,0 +1,7 @@
+[
+  { "name": "Aarav Sharma", "email": "aarav.sharma@example.com", "course": "BCA", "year": 2, "phone": "9876543210" },
+  { "name": "Ananya Verma", "email": "ananya.verma@example.com", "course": "B.Tech", "year": 3, "phone": "9123456780" },
+  { "name": "Rohan Gupta", "email": "rohan.gupta@example.com", "course": "MCA", "year": 1, "phone": "" },
+  { "name": "Isha Patel", "email": "isha.patel@example.com", "course": "B.Sc", "year": 2, "phone": "8899776655" },
+  { "name": "Kabir Mehta", "email": "kabir.mehta@example.com", "course": "MBA", "year": 1, "phone": "7766554433" }
+]
